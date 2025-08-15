@@ -2,7 +2,6 @@
 
 <img width="3294" height="900" alt="스크린샷 2025-08-10 오후 10 36 30" src="https://github.com/user-attachments/assets/b6a75e85-1d61-40b1-9045-9239bfe46f7e" />
 
-
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github)
 ![render](https://img.shields.io/badge/render-7500FF?style=for-the-badge&logo=render)
 
@@ -20,7 +19,7 @@ Use this repo as a template to deploy a Python FastAPI server over Render.
 
 3. Simply click:
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sudo-G41/pycon-AI-messenger)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Panda-raccoon/pycon-AI-messenger)
 
 ## Note
 
